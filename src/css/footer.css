@@ -1,1 +1,28 @@
 /* Сюди додавай стилі частинки Footer */
+.footer {
+  background-color: #1b414b;
+}
+.footer-logo {
+  color: #fbfbfb;
+}
+.footer-nav-link {
+  background: rgba(251, 251, 251, 0.3);
+}
+.footer-nav-link:hover,
+.footer-nav-link:focus {
+  background: #fbfbfb;
+  color: #1b414b;
+}
+.footer-subtitle {
+  font-size: 32px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+.footer-text {
+  font-size: 14px;
+  line-height: 1.18;
+  letter-spacing: 0.03em;
+  text-align: center;
+  color: #b4b7ba;
+}
