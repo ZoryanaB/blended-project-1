@@ -1,1 +1,8 @@
 /* Сюди додавай стилі частинки Header */
+.header-logo {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: -0.03em;
+  color: #1b414b;
+}
