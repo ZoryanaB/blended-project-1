@@ -1,1 +1,38 @@
 /* Сюди додавай стилі частинки Reviews */
+.section-reviews {
+}
+.section-reviews-title {
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    text-align: center;
+}
+.section-reviews-description {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.28571;
+    letter-spacing: -0.02em;
+    text-align: center;
+    color: #b4b7ba;
+}
+.section-reviews-list {
+}
+.section-reviews-list-item {
+    background: #fbfbfb;
+}
+.section-reviews-list-item-name {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    text-align: center;
+    color: #040306;
+}
+.section-reviews-list-item-feedback {
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    text-align: center;
+    color: #989899;
+}
