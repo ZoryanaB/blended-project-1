@@ -7,52 +7,52 @@
   line-height: 1;
   letter-spacing: -0.02em;
   text-align: center;
-  color: #fbfbfb;
 }
 .catalog-list {
 }
 .catalog-item {
   background: #fbfbfb;
 }
-.catalog-image {
+.catalog-item-image {
 }
-.catalog-header {
+.catalog-item-features {
 }
-.catalog-name {
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 1.2;
-  letter-spacing: -0.04em;
-  text-transform: uppercase;
-  color: #1b414b;
-}
-.catalog-description {
-  font-weight: 400;
-  font-size: 13px;
-  line-height: 1.18;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  color: #989899;
-}
-.catalog-features {
-}
-.catalog-info {
+.catalog-property {
   font-weight: 400;
   font-size: 14px;
   line-height: 1.18;
   letter-spacing: 0.03em;
-}
-.catalog-info-label {
   text-transform: uppercase;
   color: #989899;
 }
-.catalog-info-value {
+.name-n-type {
+}
+.catalog-name {
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  color: #1b414b;
+}
+.catalog-type {
+  font-size: 13px;
+}
+.catalog-property-label {
+}
+.catalog-property-value {
+  text-transform: none;
   color: #040306;
 }
 .catalog-button {
-  background: transparent;
   font-weight: 500;
   font-size: 18px;
   line-height: 1.1;
   letter-spacing: -0.02em;
+
+  color: #fbfbfb;
+  background: transparent;
+}
+.catalog-button:hover,
+.catalog-button:focus {
+  color: #1b414b;
+  background: #fbfbfb;
 }
