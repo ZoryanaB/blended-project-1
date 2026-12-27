@@ -1,1 +1,25 @@
 /* Сюди додавай стилі частинки About */
+.section-about {
+}
+.section-about-title {
+}
+.section-about-list {
+    background: #1b414b;
+}
+.section-about-list-item {
+}
+.section-about-list-item-h3 {
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 1;
+    letter-spacing: -0.05em;
+}
+.section-about-list-item-p {
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: #b4b7ba;
+}
+.section-about-image {
+}
