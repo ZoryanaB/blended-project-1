@@ -4,11 +4,17 @@
 .section-about-title {
 }
 .section-about-list {
+    /* list-style: none;
+    counter-reset: activity; */
+
     background: #1b414b;
 }
 .section-about-list-item {
+    /* counter-increment: activity; */
 }
-.section-about-list-item-h3 {
+.section-about-list-item::before {
+    /* content: counter(activity, decimal-leading-zero); */
+
     font-weight: 500;
     font-size: 32px;
     line-height: 1;
