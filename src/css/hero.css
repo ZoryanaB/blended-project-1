@@ -25,11 +25,6 @@
 }
 .hero-button:hover,
 .hero-button:focus {
-  font-weight: 500;
-  font-size: 18px;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
-  
   color: #1b414b;
   background: #fbfbfb;
 }
