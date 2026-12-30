@@ -15,32 +15,40 @@
 }
 .catalog-item-image {
 }
-.catalog-item-features {
+.catalog-name {
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #1b414b;
 }
-.catalog-property {
+.catalog-type {
   font-weight: 400;
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.18;
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: #989899;
 }
-.name-n-type {
+.catalog-item-properties-list {
 }
-.catalog-name {
-  font-weight: 500;
-  line-height: 1.2;
-  letter-spacing: -0.04em;
-  color: #1b414b;
-}
-.catalog-type {
-  font-size: 13px;
-}
-.catalog-property-label {
-}
-.catalog-property-value {
-  text-transform: none;
+.catalog-property-item {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.18;
+  letter-spacing: 0.03em;
   color: #040306;
+}
+.catalog-property-accent {
+  text-transform: uppercase;
+  color: #989899;
+}
+.catalog-item-features {
+}
+.catalog-proprties-list {
 }
 .catalog-button {
   font-weight: 500;

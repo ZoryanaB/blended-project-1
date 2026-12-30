@@ -16,7 +16,7 @@
   text-transform: uppercase;
   background: rgba(27, 65, 75, 0.5);
 }
-.header-nav-list li:first-child:hover,
-.header-nav-list li:first-child:focus {
+.header-nav-link:hover,
+.header-nav-link:focus {
   background: #1b414b;
 }
